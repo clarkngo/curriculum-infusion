@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Curriculum Infusion - AI Learning Hub</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Configure Tailwind for the "Inter" font and primary color palette -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'nsf-blue': '#164E63', // Dark Teal/Blue for primary
+                        'nsf-light': '#F0F9FF', // Light blue/off-white background
+                        'nsf-accent': '#1D4ED8', // Tailwind blue-700 for actions
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom styles for professional polish and responsiveness */
+        .subject-card {
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.06);
+            transition: transform 0.2s ease;
+        }
+        .subject-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+        }
+    </style>
+</head>
+<body class="font-sans bg-nsf-light text-gray-800 antialiased">
+
+    <!-- Header & Navigation -->
+    <header class="bg-white shadow-lg sticky top-0 z-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <div class="text-2xl font-extrabold text-nsf-blue tracking-tight">
+                <a href="index.html" class="hover:text-nsf-accent">AI Learning Hub</a>
+            </div>
+            <nav class="flex space-x-6 text-nsf-blue font-semibold">
+                <a href="index.html" class="hover:text-nsf-accent transition duration-150">← Back to Home</a>
+                <span class="text-nsf-accent">Curriculum Infusion</span>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="bg-nsf-accent text-white py-16 sm:py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h1 class="text-4xl sm:text-5xl font-extrabold mb-3 leading-tight">
+                Seamless AI Curriculum Infusion
+            </h1>
+            <p class="text-xl sm:text-2xl font-light max-w-4xl mx-auto opacity-90">
+                Integrating AI literacy into non-traditional STEM subjects to create cross-disciplinary learning experiences for K-12 students.
+            </p>
+        </div>
+    </section>
+
+    <!-- K-12 Subject Integration Guide -->
+    <section class="py-16 sm:py-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl sm:text-4xl font-extrabold text-nsf-blue mb-10 text-center">
+                Subject-Specific AI Integration Ideas
+            </h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <!-- Card 1: ELA/Humanities -->
+                <div class="subject-card bg-white p-6 rounded-xl border-b-4 border-nsf-accent">
+                    <h3 class="text-2xl font-bold text-nsf-blue mb-3">English Language Arts (ELA)</h3>
+                    <p class="text-gray-600 mb-4">Focus: **Generative AI** and the nature of authorship, bias in training data, and critical media literacy.</p>
+                    <ul class="list-disc list-inside text-sm text-gray-700 space-y-2 pl-2">
+                        <li>Analyze AI-generated texts (Copilot, ChatGPT) for tone, style, and potential factual errors.</li>
+                        <li>Explore how recommendation algorithms shape online reading habits and information access.</li>
+                        <li>Use AI story generators to study plot structure and character development.</li>
+                    </ul>
+                </div>
+
+                <!-- Card 2: History/Social Studies -->
+                <div class="subject-card bg-white p-6 rounded-xl border-b-4 border-nsf-accent">
+                    <h3 class="text-2xl font-bold text-nsf-blue mb-3">History & Social Studies</h3>
+                    <p class="text-gray-600 mb-4">Focus: **Data Bias** and its impact on historical narratives, ethical implications of surveillance/governance.</p>
+                    <ul class="list-disc list-inside text-sm text-gray-700 space-y-2 pl-2">
+                        <li>Simulate how biased data sets could lead to unfair outcomes in resource allocation (e.g., city planning).</li>
+                        <li>Discuss the role of computer vision in historical record analysis and facial recognition debates.</li>
+                        <li>Debate the ethics of autonomous systems in conflict and governance.</li>
+                    </ul>
+                </div>
+
+                <!-- Card 3: Visual Arts/Music -->
+                <div class="subject-card bg-white p-6 rounded-xl border-b-4 border-nsf-accent">
+                    <h3 class="text-2xl font-bold text-nsf-blue mb-3">Visual Arts & Music</h3>
+                    <p class="text-gray-600 mb-4">Focus: **Creative AI** tools and their influence on intellectual property, style transfer, and collaborative art.</p>
+                    <ul class="list-disc list-inside text-sm text-gray-700 space-y-2 pl-2">
+                        <li>Students experiment with image generation models (DALL-E) to understand prompt engineering.</li>
+                        <li>Analyze AI-generated compositions to understand patterns and musical structure.</li>
+                        <li>Discuss the legal and ethical landscape of AI art models trained on existing human works.</li>
+                    </ul>
+                </div>
+
+                <!-- Card 4: Science/Biology -->
+                <div class="subject-card bg-white p-6 rounded-xl border-b-4 border-nsf-accent">
+                    <h3 class="text-2xl font-bold text-nsf-blue mb-3">Science & Biology</h3>
+                    <p class="text-gray-600 mb-4">Focus: **Classification and Prediction** models in scientific research, and data analysis.</p>
+                    <ul class="list-disc list-inside text-sm text-gray-700 space-y-2 pl-2">
+                        <li>Use simple ML tools to classify images (e.g., distinguishing healthy cells from diseased ones).</li>
+                        <li>Explore predictive modeling for climate change or infectious disease spread.</li>
+                        <li>Discuss how AI accelerates drug discovery and protein folding.</li>
+                    </ul>
+                </div>
+
+                <!-- Card 5: Mathematics -->
+                <div class="subject-card bg-white p-6 rounded-xl border-b-4 border-nsf-accent">
+                    <h3 class="text-2xl font-bold text-nsf-blue mb-3">Mathematics</h3>
+                    <p class="text-gray-600 mb-4">Focus: The **Statistical and Algorithmic** foundations of AI, data modeling, and data cleaning.</p>
+                    <ul class="list-disc list-inside text-sm text-gray-700 space-y-2 pl-2">
+                        <li>Hands-on look at basic linear regression or classification algorithms (Unplugged Activity).</li>
+                        <li>Analyze large data sets to identify correlations and outliers, preparing data for "training."</li>
+                        <li>Explore the math behind encryption and security needed for AI data privacy.</li>
+                    </ul>
+                </div>
+                
+                <!-- Card 6: Health/PE -->
+                <div class="subject-card bg-white p-6 rounded-xl border-b-4 border-nsf-accent">
+                    <h3 class="text-2xl font-bold text-nsf-blue mb-3">Health & Physical Education</h3>
+                    <p class="text-gray-600 mb-4">Focus: **Wearable Tech** and personalized health, fitness trackers, and privacy implications.</p>
+                    <ul class="list-disc list-inside text-sm text-gray-700 space-y-2 pl-2">
+                        <li>Examine how smartwatches use machine learning to predict health events.</li>
+                        <li>Discuss who owns the data collected by personal health apps and wearable devices.</li>
+                        <li>Analyze the ethics of AI used in mental health diagnosis and intervention.</li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- AI Tools to Assist Student Learning Section -->
+    <section class="bg-white py-16 sm:py-24 border-t border-gray-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl sm:text-4xl font-extrabold text-nsf-blue mb-10 text-center">
+                AI-Powered Tools for Enhanced Learning
+            </h2>
+            <p class="text-xl text-gray-600 mb-12 text-center max-w-4xl mx-auto">
+                These tools, some of which are supported by our grant for prototyping or licensing, provide powerful scaffolding and personalization in the classroom.
+            </p>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Tool 1: Adaptive Tutoring -->
+                <div class="p-6 rounded-xl bg-nsf-light border border-nsf-accent/50 shadow-md">
+                    <h3 class="text-xl font-bold text-nsf-blue mb-2">Adaptive Tutoring Systems</h3>
+                    <p class="text-sm text-gray-600 mb-3">Tools that identify student knowledge gaps in real-time and provide customized problems or content.</p>
+                    <ul class="list-disc list-inside text-xs text-gray-700 pl-2">
+                        <li>**Use Case:** Personalized practice in math or foreign language vocabulary.</li>
+                        <li>**Project Link:** Aligns with our goal to develop student progress dashboards.</li>
+                    </ul>
+                </div>
+
+                <!-- Tool 2: AI Co-Authoring & Writing Feedback -->
+                <div class="p-6 rounded-xl bg-nsf-light border border-nsf-accent/50 shadow-md">
+                    <h3 class="text-xl font-bold text-nsf-blue mb-2">AI Co-Authoring Tools</h3>
+                    <p class="text-sm text-gray-600 mb-3">Assistive writing technology that helps students brainstorm, structure essays, or receive targeted revision feedback.</p>
+                    <ul class="list-disc list-inside text-xs text-gray-700 pl-2">
+                        <li>**Use Case:** Drafting stories in ELA; refining scientific reports for clarity.</li>
+                        <li>**Project Link:** Directly supports the development of our AI co-authoring story generator.</li>
+                    </ul>
+                </div>
+
+                <!-- Tool 3: Computer Vision/Image Classification -->
+                <div class="p-6 rounded-xl bg-nsf-light border border-nsf-accent/50 shadow-md">
+                    <h3 class="text-xl font-bold text-nsf-blue mb-2">Visual Classification Interfaces</h3>
+                    <p class="text-sm text-gray-600 mb-3">Simple interfaces that allow students to train basic models to recognize images (e.g., Teachable Machine).</p>
+                    <ul class="list-disc list-inside text-xs text-gray-700 pl-2">
+                        <li>**Use Case:** Classifying local flora/fauna in Science; organizing art by style in History.</li>
+                        <li>**Project Link:** Used for our "AI Unplugged" to "Powered" transition activities.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <p class="text-sm text-gray-400">
+                A project supported by the National Science Foundation (NSF 25-545)
+            </p>
+            <p class="text-xs text-gray-500 mt-2">
+                Site built by: Clark Ngo, City University of Seattle
+            </p>
+        </div>
+    </footer>
+
+</body>
+</html>
